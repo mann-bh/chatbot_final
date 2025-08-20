@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+nltk_data/
+*.pyc
+chunk_embeddings.npy
+chroma_db/
+*.log
+.DS_Store
+*.ipynb_checkpoints
+venv
